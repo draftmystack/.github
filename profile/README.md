@@ -81,7 +81,7 @@ We're not looking for feature requests — we want to understand **real pain poi
 
 Your insights will directly influence which cost drivers, assumptions, and comparison scenarios we prioritize.
 
-👉 **[Start a Discussion](https://github.com/draftmystack/.github/discussions)**
+👉 **[Start a Discussion](https://github.com/orgs/draftmystack/discussions)**
 
 ---
 

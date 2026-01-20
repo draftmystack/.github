@@ -65,6 +65,18 @@ DraftMyStack makes those assumptions explicit, challengeable, and shareable — 
 
 ---
 
+## DraftMyStack is in Private Development
+
+The core product is **proprietary and not open-source**.
+
+If you're a **platform engineer, cloud architect, or tech lead** who wants to understand infrastructure cost *before deployment*:
+
+→ **[Join the waitlist](https://draftmystack.com)** *(landing page coming soon)*
+→ Follow updates on [X (Twitter)](https://x.com/draftmystack)
+→ [Start a discussion](https://github.com/orgs/draftmystack/discussions) to share your use case
+
+---
+
 ## Share Your Experience
 
 Before we launch, we're gathering real infrastructure decision stories to shape DraftMyStack.
@@ -75,13 +87,11 @@ Before we launch, we're gathering real infrastructure decision stories to shape 
 - Justifying infrastructure decisions to stakeholders
 - Understanding hidden costs (egress, NAT, support)
 
-**Open a GitHub Discussion** and describe the decision you faced.
+**[Start a Discussion](https://github.com/orgs/draftmystack/discussions)** and describe the decision you faced.
 
 We're not looking for feature requests — we want to understand **real pain points** and the assumptions you wish you could validate earlier.
 
 Your insights will directly influence which cost drivers, assumptions, and comparison scenarios we prioritize.
-
-👉 **[Start a Discussion](https://github.com/orgs/draftmystack/discussions)**
 
 ---
 
@@ -98,7 +108,7 @@ They show how we think without revealing how we compute.
 ## Contact
 
 - 📧 Email: [hello@draftmystack.com](mailto:hello@draftmystack.com)
-- 🐦 Twitter: [@draftmystack](https://twitter.com/draftmystack)
+- 𝕏 X: [@draftmystack](https://x.com/draftmystack)
 
 ---
 
